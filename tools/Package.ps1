@@ -4,13 +4,15 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 if (-not $Executable) { $Executable = "$root\out\bin\QingmuDesk.exe" }
 if (-not $Destination) { $Destination = Join-Path $root 'dist' }
-$version = '5.4.2'
+$version = '5.4.3'
 $name = "QingmuDesk-$version-windows-x64"
 $files = [ordered]@{
     'QingmuDesk.exe' = $Executable
     'Guide.zh-CN.txt' = "$root\docs\Guide.zh-CN.txt"
     'Guide.en.txt' = "$root\docs\Guide.en.txt"
     'PRIVACY.md' = "$root\docs\PRIVACY.md"
+    'LICENSE' = "$root\LICENSE"
+    'BRANDING.md' = "$root\BRANDING.md"
 }
 foreach ($path in $files.Values) {
     $item = Get-Item -LiteralPath $path

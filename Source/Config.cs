@@ -4,7 +4,7 @@
   public string Language="auto";
   public bool Lyrics=true,LyricRow=true,OnlineLyrics=false,SpaceMusic=true;
   public int PerfMask=3;
-  public bool MusicArt=true,MusicScroll=true,Clock24=true,ClockSeconds=true;
+  public bool MusicArt=true,MusicScroll=true,MusicTime=true,Clock24=true,ClockSeconds=true;
   public List<Card> Cards=new List<Card>();public bool Maximized=false,Intro=true,Enabled=true,Island=true,Snap=true,Hover=false,Full=true,Smooth=true,Count=true,Label=true;
   public int Mode=1,Top=6,Radius=12,Round=18,Shade=66,Size=28,Pitch=73;public double Stroke=1.2;
  }
@@ -149,7 +149,7 @@
   }
   content.Children.Add(options);
   ModuleOptions();
-  Block(Setting(L("显示灵动岛"),cfg.Island,v=>{cfg.Island=v;EnsureIsland();UpdateLyrics();SyncAll();}),
+  Block(Setting(L("显示灵动岛"),cfg.Island,v=>{cfg.Island=v;EnsureIsland();UpdateLyrics();PaintHearts();SyncAll();}),
     Setting(L("鼠标悬停时展开"),cfg.Hover,v=>{cfg.Hover=v;openDelay.Stop();shutDelay.Stop();WatchOutside();}),
     
     Setting(L("全屏应用时隐藏"),cfg.Full,v=>cfg.Full=v),
@@ -164,11 +164,11 @@
    Range(L("网格间距"),cfg.Pitch,68,86,v=>{cfg.Pitch=(int)v;SyncAll();}),
    Range(L("玻璃底色浓度  %"),cfg.Shade,35,92,v=>{cfg.Shade=(int)v;foreach(var f in frames)f.Look();}),
    Setting(L("液态动效"),cfg.Smooth,UpdateLightSetting),
-   Row(LeftText(L("播放清暮工作室开头动画"),14),Inline(Button(L("预览片头"),()=>{if(Fluid)PlayOpening();else if(!test)Notice(L("请先开启系统动画和液态动效。"));}),Toggle(cfg.Intro,v=>cfg.Intro=v)),48),
+   !HasBranding?null:Row(LeftText(L("播放清暮工作室开头动画"),14),Inline(Button(L("预览片头"),()=>{if(Fluid)PlayOpening();else if(!test)Notice(L("请先开启系统动画和液态动效。"));}),Toggle(cfg.Intro,v=>cfg.Intro=v)),48),
    Setting(L("在控制中心显示图标数量"),cfg.Count,v=>{cfg.Count=v;SyncAll();}),
    Range(L("边线粗细"),cfg.Stroke,1,4,v=>{cfg.Stroke=v;foreach(var f in frames)f.Look();},.2),
    Range(L("卡片圆角"),cfg.Round,4,28,v=>{cfg.Round=(int)v;SyncAll();}));
   Block(Row(LeftText(LF("图标网格    {0} × {1}     ·     {2} 个图标",cfg.Pitch,cfg.Pitch+3,items.Count),13,"#FFD9EDFF"),Button(L("刷新图标"),()=>{Reload(true);RenderPage();})));
-  Note(L("卡片按整格移动和缩放。顶部为灵动岛预留空间。关闭液态动效也会跳过片头。"));
+  Note(L(HasBranding?"卡片按整格移动和缩放。顶部为灵动岛预留空间。关闭液态动效也会跳过片头。":"卡片按整格移动和缩放。顶部为灵动岛预留空间。"));
  }
 }

@@ -174,10 +174,23 @@
   a.KeyFrames.Add(new EasingDoubleKeyFrame(1,KeyTime.FromPercent(1),new CubicEase{EasingMode=EasingMode.EaseOut}));
   a.Duration=TimeSpan.FromMilliseconds(ms);tr.BeginAnimation(dp,a);
  }
+ // See BRANDING.md for the optional studio artwork.
+ static readonly bool HasBranding=typeof(Desk).Assembly.GetManifestResourceInfo("Signature.txt")!=null;
  static BitmapSource appMark;
  static BitmapSource MarkImage(){
   if(appMark==null){
-   using(var data=System.Reflection.Assembly.GetExecutingAssembly().GetManifestResourceStream("QingmuDesk.ico")){
+   if(!HasBranding){
+    var image=new DrawingVisual();
+    using(var d=image.RenderOpen()){
+     d.DrawRoundedRectangle(B("#24558A"),null,new Rect(8,8,240,240),36,36);
+     d.DrawRoundedRectangle(B("#CBFAFF"),null,new Rect(46,54,164,24),8,8);
+     d.DrawRoundedRectangle(B("#83DBFB"),null,new Rect(46,96,68,106),8,8);
+     d.DrawRoundedRectangle(B("#CBFAFF"),null,new Rect(130,96,80,106),8,8);
+    }
+    var neutral=new RenderTargetBitmap(256,256,96,96,PixelFormats.Pbgra32);
+    neutral.Render(image);neutral.Freeze();return appMark=neutral;
+   }
+   using(var data=typeof(Desk).Assembly.GetManifestResourceStream("QingmuDesk.ico")){
     var dec=new IconBitmapDecoder(data,BitmapCreateOptions.PreservePixelFormat,BitmapCacheOption.OnLoad);
     appMark=dec.Frames.OrderByDescending(f=>f.PixelWidth).First();appMark.Freeze();
    }
@@ -188,11 +201,17 @@
   var im=new Image{Width=size,Height=size,Source=MarkImage()};
   RenderOptions.SetBitmapScalingMode(im,BitmapScalingMode.HighQuality);return im;
  }
- // The path travels at uniform arc length through all five segments.
+ // Travel at uniform arc length along the supplied path.
  sealed class Signature:FrameworkElement{
-  static readonly Point[] route={new Point(-15.5,-90),new Point(-15.5,62),new Point(-77.5,0),
-    new Point(77.5,0),new Point(15.5,-62),new Point(15.5,90)};
-  static readonly double distance=Enumerable.Range(1,5).Sum(i=>(route[i]-route[i-1]).Length);
+  static Point[] ReadRoute(){
+   using(var reader=new StreamReader(typeof(Desk).Assembly.GetManifestResourceStream("Signature.txt"))){
+    var points=PointCollection.Parse(reader.ReadToEnd()).ToArray();
+    if(points.Length<2)throw new InvalidDataException("Invalid signature");
+    return points;
+   }
+  }
+  static readonly Point[] route=ReadRoute();
+  static readonly double distance=Enumerable.Range(1,route.Length-1).Sum(i=>(route[i]-route[i-1]).Length);
   public double progress;
   public Signature(){Width=208;Height=208;IsHitTestVisible=false;}
   protected override void OnRender(DrawingContext d){
@@ -232,6 +251,7 @@
   opening.Children[0].Opacity=1-Ease((sec-1.48)/.48);
  }
  static void PlayOpening(){
+  if(!HasBranding)return;
   if(opening!=null)EndOpening();
   opening=new Grid{ClipToBounds=true,Background=Brushes.Transparent};
   opening.Children.Add(new Coast(true));

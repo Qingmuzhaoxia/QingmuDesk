@@ -1,4 +1,5 @@
-﻿$ErrorActionPreference = "Stop"
+﻿param([string]$BrandingDirectory = '')
+$ErrorActionPreference = "Stop"
 Set-Location -LiteralPath $PSScriptRoot
 $fx = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319"
 $sdk=(Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.*\Windows.winmd' | Sort-Object FullName -Descending | Select-Object -First 1).FullName
@@ -10,7 +11,13 @@ $tlb=(Get-ChildItem 'C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NE
 if(!$tlb){throw 'Install .NET Framework SDK tools to build the media adapter.'}
 & $tlb "$env:WINDIR\System32\UIAutomationCore.dll" /namespace:DeskAutomation /out:DeskAutomation.dll /silent
 if($LASTEXITCODE){throw "Cannot load Windows automation type library"}
-& "$fx\csc.exe" /link:DeskAutomation.dll /nologo /win32icon:QingmuDesk.ico /resource:QingmuDesk.ico,QingmuDesk.ico /resource:Languages.txt,Languages.txt /target:winexe /win32manifest:app.manifest /platform:x64 /optimize /codepage:65001 "/out:$out\QingmuDesk.exe" /r:System.Web.Extensions.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Xaml.dll /r:Microsoft.CSharp.dll /r:System.Xml.Linq.dll /nowarn:1701 "/r:$fx\WPF\WindowsBase.dll" "/r:$fx\WPF\PresentationCore.dll" "/r:$fx\WPF\PresentationFramework.dll" "/r:$fx\System.Runtime.WindowsRuntime.dll" "/r:$sdk" "/r:C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.dll" Full.cs
+$resources = @()
+if ($BrandingDirectory) {
+    $icon = (Resolve-Path -LiteralPath "$BrandingDirectory\QingmuDesk.ico").Path
+    $signature = (Resolve-Path -LiteralPath "$BrandingDirectory\Signature.txt").Path
+    $resources = @("/win32icon:$icon", "/resource:$icon,QingmuDesk.ico", "/resource:$signature,Signature.txt")
+}
+& "$fx\csc.exe" /link:DeskAutomation.dll /nologo @resources /resource:Languages.txt,Languages.txt /target:winexe /win32manifest:app.manifest /platform:x64 /optimize /codepage:65001 "/out:$out\QingmuDesk.exe" /r:System.Web.Extensions.dll /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.Xaml.dll /r:Microsoft.CSharp.dll /r:System.Xml.Linq.dll /nowarn:1701 "/r:$fx\WPF\WindowsBase.dll" "/r:$fx\WPF\PresentationCore.dll" "/r:$fx\WPF\PresentationFramework.dll" "/r:$fx\System.Runtime.WindowsRuntime.dll" "/r:$sdk" "/r:C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\Facades\System.Runtime.dll" Full.cs
 exit $LASTEXITCODE
 
 

@@ -41,6 +41,20 @@
   Paint(island,"lyrics-mini");Expand(true);island.UpdateLayout();Paint(island,"lyrics-wide");
   Assert(priorVerse.Text==lines[0].text&&afterVerse.Text==lines[2].text&&glass.outline.Rect.Height==278,"previous and next");
   Assert(heartLarge.ToolTip.ToString()==L("已收藏，点击取消收藏"),"favorite true");
+  ShowSettings(1);PaintHearts();
+  Assert(heartSettings!=heartSmall&&heartSettings.Visibility==Visibility.Visible&&heartSettings.ToolTip.ToString().Contains(current),"matching favorite shortcut");
+  Paint(manager,"music-options-live");
+  playing=true;SetClock(true,4.8,15,1,null);UpdateModule();
+  Assert(timeRead.Opacity==1&&meter1.Opacity==1&&timeRead.Text!=""&&ShowPlayhead,"expanded timer enabled");
+  cfg.MusicTime=false;UpdateModule();
+  Assert(timeRead.Opacity==0&&meter1.Opacity==0&&!ShowPlayhead&&HasLyrics&&currentVerse.Opacity==1,"hide expanded time, retain lyrics");
+  Expand(false);UpdateModule();double compactWidth=miniWidth;
+  Assert(smallTimer.Opacity==0&&smallTimer.Text==""&&compactVerse.Opacity==1&&smallControls.IsHitTestVisible,"compact timer disabled");
+  SetClock(false,0,15,1,null);UpdateModule();SetClock(true,5,15,1,null);UpdateModule();
+  Assert(miniWidth==compactWidth&&playingPhase==0&&truncated.Width>0,"hidden timer never resizes on signal loss");
+  Paint(island,"timer-off");cfg.MusicTime=true;UpdateModule();
+  Assert(smallTimer.Opacity==1&&smallTimer.Text!=""&&miniWidth>=compactWidth,"enable compact timer again");
+  playing=false;SetClock(true,4.8,15,1,null);UpdateModule();Expand(true);
   ArrangeVerseRows(0);double y0=Centre(currentVerse).Y;
   ArrangeVerseRows(.5);double y1=Centre(currentVerse).Y;
   Assert(Math.Abs(y0-163)<.1&&Math.Abs(y1-152)<.1&&Centre(priorVerse).Y<y1&&currentVerse.Opacity>.7,"continuous upward scroll");
@@ -60,9 +74,19 @@
   Assert(glass.outline.Rect.Height==40&&compactVerse.Opacity==0&&Decode(Encode()).LyricRow==false,"single line option");
   Expand(true);Assert(currentVerse.Opacity==1,"expanded independent");Expand(false);
   SetFavorite(null);Assert(!favorite.HasValue&&!favoriteAvailable,"unknown favorite");
+  SetFavorite(new MusicData{liked=true,connected=true,liveHeart=true});
   SetFavorite(new MusicData{liked=false,connected=true});
+  Assert(favorite==true,"prefer confirmed state during minimized reconnect");
+  SetFavorite(new MusicData{liked=false,connected=true,liveHeart=true});
   Assert(heartSmall.ToolTip.ToString()==L("收藏到我喜欢的音乐"),"favorite false");
   Assert(IsHeart("like_number 100w+")&&!IsHeart("heartbeat")&&!IsHeart("collect")&&ReadHeartName("likenumber_red 123")==true&&ReadHeartName("like_number 100w+")==false,"only heart button");
+  Assert(HeartState("like_number 1w+","likenumber_red",null,null)==true&&
+   HeartState("like_number_red 9","like_number","pressed=false",null)==false&&
+   HeartState("like_number 20",null,"pressed=true",null)==true&&
+   HeartState("点赞数","like_number",null,"取消喜欢")==true&&
+   HeartState("heartbeat",null,"pressed=true",null)==null,"heart icon and accessible flags");
+  Assert(!HeartConfirmed(new MusicData{liked=true},false)&&!HeartConfirmed(null,false)&&
+   HeartConfirmed(new MusicData{liked=true,liveHeart=true},false),"stale playlist cannot acknowledge");
   cfg.LyricRow=true;current="Example";Assert(!HasLyrics,"track guard");
   ClearMusicTest();
   ShowSettings(1);Paint(manager,"lyrics-options");

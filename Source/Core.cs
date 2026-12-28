@@ -1,4 +1,7 @@
-﻿using A11y=DeskAutomation;
+﻿// Qingmu Desk © 2026 清暮工作室 / Qingmu Studio
+// SPDX-License-Identifier: GPL-3.0-only
+// See LICENSE for the source code and BRANDING.md for optional artwork.
+using A11y=DeskAutomation;
 using System.Xml.Linq;
 using System.Windows.Shapes;
 using Path=System.IO.Path;

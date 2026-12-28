@@ -1,4 +1,4 @@
-﻿Qingmu Desk 5.4.2  |  Qingmu Studio
+﻿Qingmu Desk 5.4.3  |  Qingmu Studio
 Windows 10 / 11 x64 with .NET Framework 4.8
 
 START
@@ -8,7 +8,7 @@ CARDS
 Drag icons to organize them on the primary screen. File locations stay the same when grouping icons. Drag on empty space to select several icons. Ctrl changes the selection and Esc cancels a drag. Hold a card title to move the card or use its edges to resize. Drag the card names in the Control Center to reorder the list. Use Shift + right click to open the extended Windows menu. File commands in that menu affect real files.
 
 ISLAND
-Scroll over the island for music, performance or clock. Click to expand, then click the top to collapse. Right click for settings. With music selected, you can toggle the second lyric row or the three-line view. Save a UTF-8 LRC file as "Artist - Title.lrc" or "Title.lrc" inside a Lyrics folder next to the executable. Reload lyrics in the music settings. Space can control playback when the empty desktop is focused. Other apps keep their own keyboard shortcuts.
+Scroll over the island for music, performance or clock. Click to expand, then click the top to collapse. Right click for settings. With music selected, you can toggle the second lyric row or the three-line view. Turn off “Show playback time and progress bar” to hide the timer in both views and the expanded progress bar. Lyric timing continues independently. The heart beside the NetEase player name in settings controls the same favorite as the island. If NetEase is minimized, the app can briefly restore its window behind other windows to access the heart, then minimize it again. Wait for the player to report the new state. Save a UTF-8 LRC file as "Artist - Title.lrc" or "Title.lrc" inside a Lyrics folder next to the executable. Reload lyrics in the music settings. Space can control playback when the empty desktop is focused. Other apps keep their own keyboard shortcuts.
 
 DATA
 Online lookup is optional and off by default. When enabled, missing local lyrics can trigger an LRCLIB request containing the track title and artist. NetEase Cloud Music playback integration can read local library metadata and player controls. It may analyze the narrow progress strip at the bottom of the player window in memory if Windows has no playback position. It does not save or upload images or record audio. Favorite control and timing depend on player support. Some themes are not recognized.
@@ -16,4 +16,6 @@ Online lookup is optional and off by default. When enabled, missing local lyrics
 EXIT AND UPDATE
 Closing the Control Center leaves the app in the tray. Click the tray icon to return. Quit Qingmu Desk to restore Windows icons. A helper process handles unexpected exits. If icons stay hidden, start the same copy again and quit normally. To update, quit and retain layout.xml and layout.xml.bak when replacing the executable. Disable autostart before moving or removing the installation. Settings and status.txt stay in the app folder. Avoid sharing these files publicly.
 
-https://github.com/Qingmuzhaoxia/QingmuDesk
+LICENSE AND SOURCE
+© 2026 Qingmu Studio. Code is released under GPL-3.0-only, without warranty. See LICENSE and BRANDING.md. Public forks must replace or omit the official artwork. Separate reuse requires permission.
+https://github.com/Qingmuzhaoxia/QingmuDesk/releases/tag/v5.4.3

@@ -69,7 +69,7 @@
   string first=Regex.Split(who,@"\s*[,;/、，]\s*")[0];
   string url="https://lrclib.net/api/search?track_name="+Uri.EscapeDataString(LyricTitle(song))+"&artist_name="+Uri.EscapeDataString(first);
   var request=(System.Net.HttpWebRequest)System.Net.WebRequest.Create(url);
-  request.AllowAutoRedirect=false;request.Timeout=7300;request.ReadWriteTimeout=7300;request.UserAgent="QingmuDesk/5.4.2 (Windows desktop)";
+  request.AllowAutoRedirect=false;request.Timeout=7300;request.ReadWriteTimeout=7300;request.UserAgent="QingmuDesk/5.4.3 (Windows desktop)";
   request.AutomaticDecompression=System.Net.DecompressionMethods.GZip|System.Net.DecompressionMethods.Deflate;
   using(token.Register(request.Abort))
   using(var response=request.GetResponse())

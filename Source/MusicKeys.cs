@@ -1,10 +1,10 @@
 ﻿partial class Desk {
- static Border heartLarge,heartSmall;
- static Border Heart(bool compact){
+ static Border heartLarge,heartSmall,heartSettings;
+ static Border Heart(bool compact,bool inSettings=false){
   var button=Tap(Symbol("\uEB51",compact?14:18),FavoriteClick,"");
   button.Width=compact?28:44;button.Height=compact?32:36;
   button.HorizontalAlignment=HorizontalAlignment.Center;button.VerticalAlignment=VerticalAlignment.Center;
-  if(compact)heartSmall=button;else heartLarge=button;
+  if(inSettings)heartSettings=button;else if(compact)heartSmall=button;else heartLarge=button;
   return button;
  }
  static void PaintHearts(){
@@ -13,11 +13,13 @@
   string hint=favoriteBusy?L("正在确认收藏状态"):!state.HasValue?L("暂时无法确认收藏状态，请打开播放器主窗口。"):
     state.Value?L("已收藏，点击取消收藏"):L("收藏到我喜欢的音乐");
   if(state.HasValue&&!favoriteAvailable)hint=(state.Value?L("已收藏"):L("未收藏"))+" · "+L("请打开播放器主窗口");
-  foreach(var b in new[]{heartLarge,heartSmall}){
+  foreach(var b in new[]{heartLarge,heartSmall,heartSettings}){
+   if(b==null)continue;
+   if(b==heartSettings)b.Visibility=cfg.Island&&activePlayer=="cloudmusic"&&current!=""?Visibility.Visible:Visibility.Collapsed;
    var icon=(TextBlock)b.Child;
    icon.Text=state==true?"\uEB52":"\uEB51";
    icon.Foreground=state==true?B("#FF889F"):state==false?Brushes.White:B("#99AEC1D5");
-   b.ToolTip=hint;b.Cursor=favoriteAvailable&&state.HasValue&&!favoriteBusy?Cursors.Hand:Cursors.Arrow;
+   b.ToolTip=b==heartSettings?current+" · "+hint:hint;b.Cursor=favoriteAvailable&&!favoriteBusy?Cursors.Hand:Cursors.Arrow;
    System.Windows.Automation.AutomationProperties.SetName(b,hint);
    if(favoriteBusy)b.Opacity=.52;else b.Opacity=1;
   }

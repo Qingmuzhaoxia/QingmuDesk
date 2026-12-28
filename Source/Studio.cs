@@ -11,6 +11,7 @@
  static Border Block(params UIElement[] rows){
   var p=new StackPanel();
   foreach(var b in rows){
+   if(b==null)continue;
    if(p.Children.Count>0)p.Children.Add(new Border{Height=1,Background=Blend("#14E0F4FF","#0CDEF4FF",0)});
    p.Children.Add(b);
   }
@@ -135,7 +136,7 @@
   var left=new DockPanel{Margin=new Thickness(17,36,17,20)};
   var sidebar=new Border{Width=206,Child=left,Background=Blend("#7A10243D","#4413203B",83),BorderBrush=B("#24C3F0FF"),BorderThickness=new Thickness(0,0,1,0)};
   DockPanel.SetDock(sidebar,Dock.Left);root.Children.Add(sidebar);
-  brandBadge=new Viewbox{Width=42,Height=42,Child=new Signature{progress=1}};
+  brandBadge=new Viewbox{Width=42,Height=42,Child=HasBranding?(UIElement)new Signature{progress=1}:Badge(42)};
   var brand=FixedLabel("清暮桌面",16,"#F5FAFF",true);
   var subline=LeftText("QINGMU  DESK",10,"#B6CDE3");subline.FontFamily=new FontFamily("Segoe UI Semibold");subline.Margin=new Thickness(1,2,0,0);
   Action brandText=()=>{brand.FontSize=Locale.EastAsian?18:15;subline.Text=Locale.EastAsian?"QINGMU  DESK":L("控制中心");};
@@ -146,8 +147,8 @@
   var exit=Tap(Inline(Symbol("\uE7E8",15),FixedLabel("退出清暮桌面",13)),Exit,L("保存布局并恢复 Windows 图标"));
   refreshChrome+=()=>exit.ToolTip=L("保存布局并恢复 Windows 图标");
   exit.Padding=new Thickness(10,0,0,0);exit.Height=41;footer.Children.Add(exit);
-  var credit=FixedLabel("清暮工作室制作",11,"#CBEAFF");credit.Margin=new Thickness(19,7,0,0);footer.Children.Add(credit);
-  var version=LeftText("VERSION    5.4.2",10,"#B8D0EB");version.Margin=new Thickness(19,4,0,0);version.FontFamily=new FontFamily("Segoe UI Semibold");
+  var credit=FixedLabel(HasBranding?"清暮工作室制作":"社区版 · 非官方",11,"#CBEAFF");credit.Margin=new Thickness(19,7,0,0);footer.Children.Add(credit);
+  var version=LeftText("VERSION    5.4.3",10,"#B8D0EB");version.Margin=new Thickness(19,4,0,0);version.FontFamily=new FontFamily("Segoe UI Semibold");
   footer.Children.Add(version);DockPanel.SetDock(footer,Dock.Bottom);left.Children.Add(footer);
   var stack=new Grid{VerticalAlignment=VerticalAlignment.Top};
   tidePill=Lens(null,15,true);tidePill.Height=48;tidePill.VerticalAlignment=VerticalAlignment.Top;tidePill.IsHitTestVisible=false;
@@ -173,7 +174,7 @@
   if(manager==null)BuildStudio();
   else EndOpening();
   RenderPage();if(test&&!manager.IsLoaded){manager.WindowStartupLocation=WindowStartupLocation.Manual;manager.Left=-6000;manager.ShowActivated=!cfg.Maximized;}
-  bool openingNow=(!test||motionTest)&&!launched&&Fluid&&cfg.Intro;launched=true;
+  bool openingNow=HasBranding&&(!test||motionTest)&&!launched&&Fluid&&cfg.Intro;launched=true;
   if(manager.WindowState==WindowState.Minimized)manager.WindowState=cfg.Maximized?WindowState.Maximized:WindowState.Normal;
   if(!manager.IsVisible)manager.Show();
   if(openingNow)PlayOpening();

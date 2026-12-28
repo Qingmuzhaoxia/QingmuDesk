@@ -1,6 +1,6 @@
 ﻿partial class Desk{
  static void Status(){
-  Log("v5.4.2 language="+Locale.Codes[Locale.Index]+" active="+active+" native="+Native.IsWindowVisible(IconList())+" cards="+frames.Count+" membership="+string.Join(",",frames.Select(f=>Members(f.model).Count))+" total="+items.Count+" loose="+items.Count(Loose)+" rendered="+scene.Children.Count+" attached="+Attached()+" host="+Class(Parent())+" shown="+Native.IsWindowVisible(Handle())+" cloaked="+Cloaked(Handle())+" hit="+AtSurface()+" returns="+returns+" verified="+verified+" error="+issue+" repairs="+repairs+" previews="+Pictures.Count+" desktopMenu="+DesktopMenu.state+" guard="+(guard!=null&&!guard.HasExited)+" island="+cfg.Mode+" safe="+!items.Any(v=>Loose(v)&&!Clear(Foot(v.position)))+" glass="+(backdrop!=null)+" peekRequest="+peekProtected+" peekResult="+peekResult+" islandShown="+(island!=null&&island.IsVisible)+" gpu="+GpuText()+" meter="+meterState+" control="+transportPath+" actions="+barActions+" lastCommand="+lastCommand+" media="+Mode+" players="+string.Join(",",players.Select(p=>p.id))+" selected="+activePlayer+" playing="+playing+" artwork="+(cover!=null?"album":current.Length>0?"disc":"none")+" seek="+SeekBar.reason+" clock="+clockKind+" lyrics="+lyricSource+" heart="+(favorite.HasValue?"known":"unknown")+" heartControl="+favoriteAvailable+" heartProbe="+heartProbe+" durationKnown="+(until>0)+" timed="+ShowPlayhead+" "+Report());
+  Log("v5.4.3 language="+Locale.Codes[Locale.Index]+" active="+active+" native="+Native.IsWindowVisible(IconList())+" cards="+frames.Count+" membership="+string.Join(",",frames.Select(f=>Members(f.model).Count))+" total="+items.Count+" loose="+items.Count(Loose)+" rendered="+scene.Children.Count+" attached="+Attached()+" host="+Class(Parent())+" shown="+Native.IsWindowVisible(Handle())+" cloaked="+Cloaked(Handle())+" hit="+AtSurface()+" returns="+returns+" verified="+verified+" error="+issue+" repairs="+repairs+" previews="+Pictures.Count+" desktopMenu="+DesktopMenu.state+" guard="+(guard!=null&&!guard.HasExited)+" island="+cfg.Mode+" safe="+!items.Any(v=>Loose(v)&&!Clear(Foot(v.position)))+" glass="+(backdrop!=null)+" peekRequest="+peekProtected+" peekResult="+peekResult+" islandShown="+(island!=null&&island.IsVisible)+" gpu="+GpuText()+" meter="+meterState+" control="+transportPath+" actions="+barActions+" lastCommand="+lastCommand+" media="+Mode+" players="+string.Join(",",players.Select(p=>p.id))+" selected="+activePlayer+" playing="+playing+" artwork="+(cover!=null?"album":current.Length>0?"disc":"none")+" seek="+SeekBar.reason+" clock="+clockKind+" lyrics="+lyricSource+" heart="+(favorite.HasValue?"known":"unknown")+" heartControl="+favoriteAvailable+" heartProbe="+heartProbe+" heartResult="+heartResult+" musicTime="+cfg.MusicTime+" durationKnown="+(until>0)+" timed="+ShowPlayhead+" "+Report());
  }
  static void TrayClick(Forms.MouseButtons button){
   if(button==Forms.MouseButtons.Left)ShowSettings(pageIndex);
@@ -57,7 +57,7 @@
   }finally{reading=false;}
  }
  static void Exit(){
-  if(done)return;Release(true);done=true;CancelLyrics();UpdateGpu();WatchOutside();SyncMeter();meterWake.Set();Restore();Unmount();Save();if(tray!=null){tray.Visible=false;tray.Dispose();}
+  if(done)return;if(pendingHeartWindow!=null)pendingHeartWindow.Dispose();Release(true);done=true;CancelLyrics();UpdateGpu();WatchOutside();SyncMeter();meterWake.Set();Restore();Unmount();Save();if(tray!=null){tray.Visible=false;tray.Dispose();}
   Log("stopped native="+Native.IsWindowVisible(IconList()));Application.Current.Shutdown();
  }
  static void Assert(bool ok,string tag){if(!ok)throw new Exception(tag);}
@@ -135,11 +135,16 @@
    cfg.Pitch=73;cfg.Size=28;SyncAll();
    LaunchPanel(true);Assert(manager==null&&launched,"login does not open panel");launched=false;
    LaunchPanel(false);CheckLogin();CheckCardOrder();Paint(manager,"studio");CheckLight();
-   PlayOpening();IntroFrame(.77);Paint(manager,"ink");IntroFrame(1.31);Paint(manager,"signature");
-   IntroFrame(1.64);Paint(manager,"dock");IntroFrame(2.01);manager.UpdateLayout();Paint(manager,"signature-finish");
-   Assert(splashArt.Children.Count==1&&brandBadge.Child is Signature&&signature.Opacity==1&&
-    (signature.TranslatePoint(new Point(104,104),shell)-brandBadge.TranslatePoint(new Point(21,21),shell)).Length<1.5,"continuous blue logo "+signature.TranslatePoint(new Point(104,104),shell)+" expected "+brandBadge.TranslatePoint(new Point(21,21),shell));
-   EndOpening();Assert(opening==null&&brandBadge.Opacity==1,"skip intro");
+   PlayOpening();
+   if(HasBranding){
+    IntroFrame(.77);Paint(manager,"ink");IntroFrame(1.31);Paint(manager,"signature");
+    IntroFrame(1.64);Paint(manager,"dock");IntroFrame(2.01);manager.UpdateLayout();Paint(manager,"signature-finish");
+    Assert(splashArt.Children.Count==1&&brandBadge.Child is Signature&&signature.Opacity==1&&
+     (signature.TranslatePoint(new Point(104,104),shell)-brandBadge.TranslatePoint(new Point(21,21),shell)).Length<1.5,"continuous blue logo "+signature.TranslatePoint(new Point(104,104),shell)+" expected "+brandBadge.TranslatePoint(new Point(21,21),shell));
+    EndOpening();Assert(opening==null&&brandBadge.Opacity==1,"skip intro");
+   }else{
+    Assert(opening==null&&brandBadge.Child is Image&&typeof(Desk).Assembly.GetManifestResourceInfo("QingmuDesk.ico")==null,"unbranded build");
+   }
    Assert(Decode(Encode()).Intro&&MarkImage().PixelWidth>=128,"intro and icon");
    NewFrame();Assert(frames.Count==3,"add");DeleteFrame(frames[2].model);
    ShowSettings(2);Paint(manager,"layout");ShowSettings(1);Paint(manager,"controls");Switch(0);Switch(2);Switch(1);
@@ -346,7 +351,7 @@
      if(opening!=null&&signature.progress>0&&signature.progress<1)samples++;
      if(opening==null||testWatch.ElapsedMilliseconds>5200){
       watch.Stop();
-      bool ok=opening==null&&samples>3&&brandBadge.Opacity==1;
+      bool ok=opening==null&&(HasBranding?samples>3:samples==0)&&brandBadge.Opacity==1;
       ShowSettings(1);ShowSettings(2);manager.Width=716;manager.Height=476;
       manager.UpdateLayout();Paint(manager,"narrow");
       Log((ok?"PASS":"FAIL")+" timed opening, samples="+samples+" duration="+testWatch.ElapsedMilliseconds+" ms; small screen, scrollable="+(managerScroll.ScrollableHeight>0));

@@ -9,6 +9,8 @@
 已自动保存|已自動儲存|Autosaved|Enregistré|Gespeichert|Сохранено|Guardado|自動保存済み
 退出清暮桌面|結束清暮桌面|Quit Qingmu Desk|Quitter Qingmu Desk|Qingmu beenden|Выйти из Qingmu|Salir de Qingmu|清暮デスクを終了
 保存布局并恢复 Windows 图标|儲存配置並還原 Windows 圖示|Save layout and restore Windows icons|Enregistrer la disposition et restaurer les icônes Windows|Layout speichern und Windows-Symbole wiederherstellen|Сохранить раскладку и вернуть значки Windows|Guardar diseño y restaurar los iconos de Windows|配置を保存して Windows のアイコンを復元
+社区版 · 非官方|社群版 · 非官方|Unofficial build|Version non officielle|Inoffizielle Version|Неофициальная сборка|Versión no oficial|非公式ビルド
+卡片按整格移动和缩放。顶部为灵动岛预留空间。|卡片以整格移動及縮放。頂端為動態島預留空間。|Cards snap to the grid. Space at the top is reserved for the island.|Les cartes suivent la grille. Le haut est réservé à l'îlot.|Karten rasten am Raster ein. Oben bleibt Platz für die Insel.|Карточки привязаны к сетке. Сверху оставлено место для острова.|Las tarjetas se ajustan a la cuadrícula. Arriba se reserva espacio para la isla.|カードはグリッドに揃います。画面上部はアイランド用に空けてあります。
 清暮工作室制作|清暮工作室製作|By Qingmu Studio|Par Qingmu Studio|Von Qingmu Studio|От Qingmu Studio|Por Qingmu Studio|清暮スタジオ制作
 最小化|最小化|Minimize|Réduire|Minimieren|Свернуть|Minimizar|最小化
 最大化或还原|最大化或還原|Maximize or restore|Agrandir ou restaurer|Maximieren oder wiederherstellen|Развернуть или восстановить|Maximizar o restaurar|最大化または元に戻す
@@ -187,3 +189,4 @@ Windows 最忙 GPU 引擎|Windows 最忙的 GPU 引擎|Busiest Windows GPU engin
 请打开播放器主窗口|請開啟播放器主視窗|Open the player window|Ouvrez le lecteur|Player öffnen|Откройте плеер|Abre el reproductor|プレーヤーを開いてください
 未能确认收藏变更，请在播放器中查看。|無法確認收藏變更，請在播放器中查看。|Couldn’t confirm the change. Check the player.|Modification non confirmée. Vérifiez dans le lecteur.|Änderung nicht bestätigt. Bitte im Player prüfen.|Изменение не подтверждено. Проверьте в плеере.|Cambio sin confirmar. Comprueba el reproductor.|変更を確認できません。プレーヤーで確認してください。
 桌面空闲时按空格播放或暂停|桌面閒置時按空白鍵播放或暫停|Press Space on the desktop to play or pause|Espace sur le bureau pour lire ou mettre en pause|Leertaste auf dem Desktop für Wiedergabe oder Pause|Пробел на рабочем столе для запуска или паузы|Espacio en el escritorio para reproducir o pausar|デスクトップでスペースキーを押して再生・一時停止
+显示播放时间和进度条|顯示播放時間和進度條|Show playback time and progress bar|Afficher le temps de lecture et la barre de progression|Wiedergabezeit und Fortschrittsbalken anzeigen|Показывать время воспроизведения и шкалу прогресса|Mostrar el tiempo de reproducción y la barra de progreso|再生時間と進行状況バーを表示

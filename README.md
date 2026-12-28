@@ -2,9 +2,11 @@
 
 把桌面图标收进可自由排布的玻璃卡片，在屏幕顶部切歌、看歌词或查看电脑负载。清暮桌面在 Windows 主屏上显示独立布局，退出后恢复原生桌面图标。
 
-**[下载 Windows x64 便携版](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/download/v5.4.2/QingmuDesk-5.4.2-windows-x64.zip)**　·　[版本与校验文件](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/tag/v5.4.2)　·　[English](README.en.md)　·　[使用手册](docs/Guide.zh-CN.txt)
+**[下载 Windows x64 便携版 5.4.3](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/download/v5.4.3/QingmuDesk-5.4.3-windows-x64.zip)**　·　[版本与校验文件](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/tag/v5.4.3)　·　[English](README.en.md)　·　[使用手册](docs/Guide.zh-CN.txt)
 
-![清暮桌面 5.4.2 控制中心，显示常用与工具两个示例收纳卡片](docs/images/studio.png)
+**[GPL-3.0-only](LICENSE)**　·　[品牌素材授权](BRANDING.md)　·　[5.4.3 对应源码](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/download/v5.4.3/QingmuDesk-5.4.3-source.zip)
+
+![清暮桌面控制中心示例，截图来自 5.4.2](docs/images/studio.png)
 
 ## 第一次打开
 
@@ -26,7 +28,7 @@
 
 在岛上滚动鼠标切换音乐、性能和时钟。单击展开，再点顶部收起。悬停展开和全屏隐藏可以单独设置。
 
-- **音乐**　支持播放、暂停、上一首、下一首和专辑封面。展开显示三行同步歌词，折叠时可选择显示第二行。歌词按行滚动，当前行随时间逐渐点亮。
+- **音乐**　支持播放、暂停、上一首、下一首和专辑封面。可在音乐设置单独隐藏计时和进度条。展开显示三行同步歌词，折叠时可选择显示第二行。歌词按行滚动，当前行随时间逐渐点亮。
 - **性能**　选择折叠时展示的 CPU、内存、GPU 和下载速度。展开后显示全部指标。没有可用的 GPU 数据时显示短横线。
 - **时钟**　支持 12 或 24 小时制，可单独显示秒数。
 
@@ -40,9 +42,15 @@
 
 本地歌词优先。**联网查询默认关闭**，启用后本地缺失时会向 LRCLIB 发送歌名和歌手。网易云没有上报进度时，清暮可能在本机临时分析播放器底部进度条区域，不保存或上传画面。详见 [数据与权限说明](docs/PRIVACY.md)。
 
+## 许可证与品牌素材
+
+- **源码**　程序和构建脚本采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`）。允许使用、修改和商用。分发改版时须注明改动，按 GPLv3 授权并向接收者提供对应源码。程序按现状提供，不提供担保。
+- **个人 Logo、清暮工作室标志、含标志的图标和开头动画**　这些视觉素材[单独授权](BRANDING.md)。允许本地编译测试、完整传播官方原版和使用截图介绍项目。
+- **公开发布改版**　须移除或替换上述素材，明确标注非官方版本。默认构建不含官方图标和片头。单独使用品牌素材须另获许可，不得冒充官方或暗示工作室背书。通用动画代码仍适用 GPLv3。
+
 ## 开发与反馈
 
-- [编译、运行测试和打包](docs/BUILD.md) · [5.4.2 更新说明](CHANGELOG.md)
+- [编译、运行测试和打包](docs/BUILD.md) · [5.4.3 更新说明](CHANGELOG.md)
 - [反馈问题](https://github.com/Qingmuzhaoxia/QingmuDesk/issues/new/choose) 时请注明 Windows 版本、缩放比例和复现步骤，先遮盖个人文件名和账号信息。
 
 清暮工作室制作

@@ -175,7 +175,8 @@
    if(run!=null&&string.IsNullOrWhiteSpace(song))ParseTitle(run.app,run.title,out song,out who);
    MusicData data=null;
    if(pick!=null&&pick.id=="cloudmusic"&&song.Length!=0){
-    var probe=System.Threading.Tasks.Task.Run(()=>ReadMusicData(run,song,who,!timed));
+    bool needClock=!timed&&(cfg.MusicTime||cfg.Lyrics||cfg.LyricRow);
+    var probe=System.Threading.Tasks.Task.Run(()=>ReadMusicData(run,song,who,needClock));
     if(await System.Threading.Tasks.Task.WhenAny(probe,System.Threading.Tasks.Task.Delay(550))==probe)data=await probe;
     if(done||rev!=mediaRevision||cfg.Mode!=0||!cfg.Island)return;
    }
@@ -186,7 +187,8 @@
    UpdateArt(thumbnail);
    RouteMeter(activePlayer,run,source!=null&&!playing);
    ApplyMusicTime(timed,seconds,length,speed,data);
-   SetFavorite(data);LoadLyrics();
+   if(!favoriteBusy||favoriteKey!=PlaybackKey)SetFavorite(data);
+   LoadLyrics();
    Mode=pick==null?"idle":source!=null?"session":song!=""?"title":"open";
    playerHint=pick==null?"点左侧音符选择音乐软件":
     playing?"正在播放":source!=null||(run!=null&&run.barPlaying.HasValue)?"已暂停":song!=""?"未检测到播放":"已打开";

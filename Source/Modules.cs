@@ -92,9 +92,11 @@
   }else{
    live=LeftText("",12,"#A7E8F9");live.MaxWidth=230;
    if(cfg.Mode==0){
-    Block(Row(section,live,34),
+    var heart=Heart(true,true);PaintHearts();
+    Block(Row(section,Inline(live,heart),34),
      Setting(L("折叠时显示歌曲封面"),cfg.MusicArt,v=>{cfg.MusicArt=v;UpdateModule();}),
      Setting(L("展开时滚动长歌名"),cfg.MusicScroll,v=>{cfg.MusicScroll=v;ApplyTitleStyle();UpdateCrawl();}),
+     Setting(L("显示播放时间和进度条"),cfg.MusicTime,v=>{cfg.MusicTime=v;UpdateModule();}),
      Setting(L("桌面空闲时按空格播放或暂停"),cfg.SpaceMusic,v=>cfg.SpaceMusic=v));
     var lookup=Setting(L("本地无歌词时查询 LRCLIB"),cfg.OnlineLyrics,v=>{cfg.OnlineLyrics=v;UpdateLyrics();});
     ((FrameworkElement)lookup).ToolTip=L("仅发送歌名和歌手，时长在本地比对。");
@@ -151,11 +153,13 @@
   double oldWidth=manager.Width;manager.Width=716;Paint(manager,"performance-narrow");manager.Width=oldWidth;
   cfg.PerfMask=4;Assert(!FlipMetric(2)&&cfg.PerfMask==4&&FlipMetric(0)&&cfg.PerfMask==5,"minimum one metric");
   cfg.PerfMask=initial;rate=0;phase=0;UpdateModule();
-  cfg.MusicArt=cfg.MusicScroll=cfg.Clock24=cfg.ClockSeconds=false;
+  cfg.MusicArt=cfg.MusicScroll=cfg.MusicTime=cfg.Clock24=cfg.ClockSeconds=false;
   var saved=Decode(Encode());
-  Assert(!saved.MusicArt&&!saved.MusicScroll&&!saved.Clock24&&!saved.ClockSeconds,"module preferences persist");
+  Assert(!saved.MusicArt&&!saved.MusicScroll&&!saved.MusicTime&&!saved.Clock24&&!saved.ClockSeconds,"module preferences persist");
+  var legacy=Encode();legacy.Root.Attribute("MusicTime").Remove();
+  Assert(Decode(legacy).MusicTime,"existing layouts keep the timer");
   Assert(ClockFace(new DateTime(2026,12,28,13,7,48))=="下午 1:07","12h clock without seconds");
-  cfg.MusicArt=cfg.MusicScroll=cfg.Clock24=cfg.ClockSeconds=true;
+  cfg.MusicArt=cfg.MusicScroll=cfg.MusicTime=cfg.Clock24=cfg.ClockSeconds=true;
   RenderPage();
  }
 }
