@@ -1,0 +1,189 @@
+语言|語言|Language|Langue|Sprache|Язык|Idioma|言語
+跟随系统|跟隨系統|System default|Langue du système|Systemsprache|Язык системы|Idioma del sistema|システムに合わせる
+清暮桌面|清暮桌面|Qingmu Desk|Qingmu Desk|Qingmu Desk|Qingmu Desk|Qingmu Desk|清暮デスク
+控制中心|控制中心|Control center|Centre de contrôle|Steuerzentrale|Панель управления|Centro de control|コントロールセンター
+收纳卡片|收納卡片|Cards|Cartes|Karten|Карточки|Tarjetas|カード
+灵动岛|動態島|Dynamic Island|Îlot dynamique|Dynamic Island|Динамический остров|Isla dinámica|ダイナミックアイランド
+外观与吸附|外觀與對齊|Appearance|Apparence|Darstellung|Оформление|Apariencia|外観と整列
+保存失败|儲存失敗|Save failed|Échec de l’enregistrement|Speichern fehlgeschlagen|Ошибка сохранения|Error al guardar|保存に失敗しました
+已自动保存|已自動儲存|Autosaved|Enregistré|Gespeichert|Сохранено|Guardado|自動保存済み
+退出清暮桌面|結束清暮桌面|Quit Qingmu Desk|Quitter Qingmu Desk|Qingmu beenden|Выйти из Qingmu|Salir de Qingmu|清暮デスクを終了
+保存布局并恢复 Windows 图标|儲存配置並還原 Windows 圖示|Save layout and restore Windows icons|Enregistrer la disposition et restaurer les icônes Windows|Layout speichern und Windows-Symbole wiederherstellen|Сохранить раскладку и вернуть значки Windows|Guardar diseño y restaurar los iconos de Windows|配置を保存して Windows のアイコンを復元
+清暮工作室制作|清暮工作室製作|By Qingmu Studio|Par Qingmu Studio|Von Qingmu Studio|От Qingmu Studio|Por Qingmu Studio|清暮スタジオ制作
+最小化|最小化|Minimize|Réduire|Minimieren|Свернуть|Minimizar|最小化
+最大化或还原|最大化或還原|Maximize or restore|Agrandir ou restaurer|Maximieren oder wiederherstellen|Развернуть или восстановить|Maximizar o restaurar|最大化または元に戻す
+收起到托盘|縮小到系統匣|Minimize to tray|Réduire dans la zone de notification|In den Infobereich minimieren|Свернуть в трей|Minimizar a la bandeja|通知領域に格納
+开机自启动|開機自動啟動|Autostart|Au démarrage|Autostart|Автозапуск|Inicio auto.|自動起動
+，已开启|，已開啟|, on|, activé|, ein|, вкл.|, activado|、オン
+，已关闭|，已關閉|, off|, désactivé|, aus|, выкл.|, desactivado|、オフ
+登录 Windows 时自动运行清暮桌面并收起控制中心|登入 Windows 時自動執行清暮桌面並收起控制中心|Start Qingmu Desk in the tray when you sign in to Windows|Lancer Qingmu Desk dans la zone de notification à la connexion à Windows|Qingmu Desk bei der Windows-Anmeldung im Infobereich starten|Запускать Qingmu Desk в трее при входе в Windows|Iniciar Qingmu Desk en la bandeja al entrar en Windows|Windows サインイン時に通知領域で清暮デスクを起動
+已添加到当前用户的启动文件夹。登录后自动运行并收起控制中心。|已加入目前使用者的啟動資料夾。登入後會自動在系統匣執行。|Added to your Startup folder. Qingmu Desk will start in the tray when you sign in.|Ajouté à votre dossier Démarrage. Qingmu Desk se lancera dans la zone de notification à la connexion.|Zum Autostart hinzugefügt. Qingmu Desk startet bei der Anmeldung im Infobereich.|Добавлено в автозагрузку. При входе Qingmu Desk запустится в трее.|Añadido a la carpeta Inicio. Qingmu Desk se abrirá en la bandeja al iniciar sesión.|スタートアップに追加しました。サインイン時に通知領域で起動します。
+图标与卡片共用网格。关闭美化即可恢复 Windows 布局。|圖示與卡片共用格線。關閉美化即可還原 Windows 配置。|Icons and cards share a grid. Turn off desktop styling to restore the Windows layout.|Les icônes et les cartes partagent une grille. Désactivez le style pour retrouver la disposition Windows.|Symbole und Karten nutzen dasselbe Raster. Schalten Sie den Desktop-Stil aus, um das Windows-Layout wiederherzustellen.|Значки и карточки размещаются на общей сетке. Отключите оформление, чтобы вернуть раскладку Windows.|Los iconos y las tarjetas comparten una cuadrícula. Desactiva el estilo para recuperar el diseño de Windows.|アイコンとカードは同じグリッドに並びます。カスタマイズをオフにすると Windows の配置に戻ります。
+美化模式|美化模式|Desktop styling|Style du bureau|Desktop-Stil|Оформление рабочего стола|Estilo del escritorio|デスクトップのカスタマイズ
+图标大小|圖示大小|Icon size|Taille des icônes|Symbolgröße|Размер значков|Tamaño de iconos|アイコンのサイズ
+网格间距|格線間距|Grid spacing|Pas de la grille|Rasterabstand|Шаг сетки|Espaciado|グリッド間隔
+玻璃底色浓度  %|玻璃底色濃度  %|Glass tint  %|Teinte du verre  %|Glastönung  %|Тон стекла  %|Tinte del vidrio  %|ガラスの濃さ  %
+液态动效|液態動效|Fluid animations|Animations fluides|Fließende Animationen|Плавные анимации|Animaciones fluidas|流れるようなアニメーション
+播放清暮工作室开头动画|播放清暮工作室開場動畫|Play the Qingmu Studio intro|Lire l’intro de Qingmu Studio|Intro von Qingmu Studio abspielen|Заставка Qingmu Studio|Reproducir la intro de Qingmu Studio|清暮スタジオのオープニングを再生
+预览片头|預覽片頭|Preview|Aperçu|Vorschau|Просмотр|Vista previa|プレビュー
+请先开启系统动画和液态动效。|請先開啟系統動畫和液態動效。|Turn on Windows animations and fluid animations first.|Activez d’abord les animations de Windows et les animations fluides.|Aktivieren Sie zuerst die Windows-Animationen und die fließenden Animationen.|Сначала включите анимацию Windows и плавные анимации.|Primero activa las animaciones de Windows y las animaciones fluidas.|先に Windows のアニメーションと流れるようなアニメーションをオンにしてください。
+在控制中心显示图标数量|在控制中心顯示圖示數量|Show icon count in the control center|Afficher le nombre d’icônes dans le centre de contrôle|Anzahl der Symbole in der Steuerzentrale anzeigen|Показывать число значков в панели управления|Mostrar el número de iconos en el centro de control|コントロールセンターにアイコン数を表示
+边线粗细|框線粗細|Border width|Épaisseur du trait|Rahmenstärke|Толщина рамки|Grosor del borde|枠線の太さ
+卡片圆角|卡片圓角|Corner radius|Rayon des angles|Eckenradius|Скругление|Radio de esquina|カードの角の丸み
+图标网格    {0} × {1}     ·     {2} 个图标|圖示格線    {0} × {1}     ·     {2} 個圖示|Grid  {0} × {1}   ·   Icons  {2}|Grille  {0} × {1}   ·   Icônes  {2}|Raster  {0} × {1}   ·   Symbole  {2}|Сетка  {0} × {1}   ·   Значки  {2}|Cuadrícula  {0} × {1}   ·   Iconos  {2}|グリッド  {0} × {1}　·　アイコン {2} 個
+刷新图标|重新整理圖示|Refresh icons|Actualiser les icônes|Symbole aktualisieren|Обновить значки|Actualizar iconos|アイコンを更新
+卡片按整格移动和缩放。顶部为灵动岛预留空间。关闭液态动效也会跳过片头。|卡片以整格移動及縮放。頂端為動態島預留空間。關閉液態動效也會略過開場動畫。|Cards move and resize in grid steps. The top of the screen leaves room for the island. Turning off fluid animations also skips the intro.|Les cartes suivent la grille lors du déplacement et du redimensionnement. Un espace en haut est réservé à l’îlot. Désactiver les animations fluides désactive aussi l’intro.|Karten rasten beim Verschieben und Skalieren ein. Oben bleibt Platz für die Insel. Ohne fließende Animationen entfällt auch das Intro.|Карточки перемещаются и меняют размер по сетке. Сверху оставлено место для острова. Если отключить плавные анимации, заставка тоже отключится.|Las tarjetas se mueven y cambian de tamaño por celdas. Arriba se reserva espacio para la isla. Al desactivar las animaciones fluidas también se omite la intro.|カードの移動とサイズ変更はグリッド単位です。画面上部はアイランド用に空けてあります。アニメーションをオフにするとオープニングも省略されます。
+收纳框|收納框|Card|Carte|Karte|Карточка|Tarjeta|カード
+常用|常用|Favorites|Favoris|Favoriten|Избранное|Favoritos|よく使うもの
+工具|工具|Tools|Outils|Tools|Инструменты|Herramientas|ツール
+待整理|待整理|Unsorted|À trier|Unsortiert|Разобрать|Sin ordenar|未整理
+未命名|未命名|Untitled|Sans nom|Unbenannt|Без названия|Sin nombre|名称未設定
+没有足够空位，请先缩小其他卡片。|空間不足，請先縮小其他卡片。|Not enough room. Make other cards smaller first.|Espace insuffisant. Réduisez d’abord les autres cartes.|Nicht genug Platz. Verkleinern Sie zuerst andere Karten.|Недостаточно места. Сначала уменьшите другие карточки.|No hay espacio suficiente. Reduce antes otras tarjetas.|空きが足りません。先にほかのカードを小さくしてください。
+{0:0} 列   ×   {1:0} 行|{0:0} 欄   ×   {1:0} 列|{0:0} cols × {1:0} rows|{0:0} col. × {1:0} lignes|{0:0} Sp. × {1:0} Zeilen|{0:0} ст. × {1:0} стр.|{0:0} col. × {1:0} filas|{0:0} 列 × {1:0} 行
+{0} 个图标|{0} 個圖示|Icons  {0}|Icônes  {0}|Symbole  {0}|Значки  {0}|Iconos  {0}|アイコン {0} 個
+拖动下方名称调整顺序。长按桌面卡片标题可移动，拖动边缘可调整大小。|拖曳下方名稱調整順序。長按桌面卡片標題即可移動，拖曳邊緣可調整大小。|Drag the names below to reorder cards. On the desktop, hold a card title to move it or drag an edge to resize it.|Faites glisser les noms pour réorganiser les cartes. Sur le bureau, maintenez le titre pour déplacer la carte ou faites glisser un bord pour la redimensionner.|Ziehen Sie die Namen in die gewünschte Reihenfolge. Halten Sie einen Kartentitel auf dem Desktop zum Verschieben gedrückt. Ziehen Sie am Rand, um die Größe zu ändern.|Перетаскивайте названия, чтобы менять порядок карточек. На рабочем столе удерживайте заголовок для перемещения или тяните за край для изменения размера.|Arrastra los nombres para cambiar el orden. En el escritorio, mantén pulsado el título para mover la tarjeta o arrastra un borde para cambiar el tamaño.|下の名前をドラッグすると順序を変更できます。デスクトップではタイトルを長押ししてカードを移動し、端をドラッグしてサイズを変更します。
+我的卡片|我的卡片|My cards|Mes cartes|Meine Karten|Карточки|Mis tarjetas|マイカード
+查看原桌面|檢視原桌面|Show desktop|Bureau initial|Original zeigen|Без оформления|Escritorio original|元のデスクトップ
+开启美化|開啟美化|Apply style|Activer le style|Stil aktivieren|Оформить|Aplicar estilo|有効にする
+＋  添加卡片|＋  新增卡片|＋  Add card|＋  Ajouter|＋  Neue Karte|＋  Добавить|＋  Añadir|＋  カード追加
+添加第一个卡片后即可调整它的位置和大小。|新增第一張卡片後即可調整位置和大小。|Add your first card to adjust its position and size.|Ajoutez une première carte pour régler sa position et sa taille.|Fügen Sie eine Karte hinzu, um Position und Größe anzupassen.|Добавьте карточку, чтобы настроить её положение и размер.|Añade una tarjeta para ajustar su posición y tamaño.|カードを追加すると位置とサイズを調整できます。
+移除卡片|移除卡片|Remove card|Retirer la carte|Karte entfernen|Убрать карточку|Quitar tarjeta|カードを削除
+移除后，图标会回到美化桌面的空位。|移除後，圖示會回到美化桌面的空位。|Icons will return to free spaces on the desktop.|Les icônes retrouveront des emplacements libres sur le bureau.|Die Symbole werden auf freie Plätze auf dem Desktop verschoben.|Значки вернутся на свободные места рабочего стола.|Los iconos volverán a espacios libres del escritorio.|アイコンはデスクトップの空きスペースに戻ります。
+名称|名稱|Name|Nom|Name|Название|Nombre|名前
+强调色|強調色|Accent color|Couleur d’accent|Akzentfarbe|Цвет акцента|Color de énfasis|アクセントカラー
+显示这张卡片|顯示這張卡片|Show this card|Afficher cette carte|Diese Karte anzeigen|Показывать карточку|Mostrar esta tarjeta|このカードを表示
+锁定位置和大小|鎖定位置和大小|Lock position and size|Verrouiller la position et la taille|Position und Größe sperren|Закрепить положение и размер|Bloquear posición y tamaño|位置とサイズを固定
+在空白处拖动可框选图标，按住 Ctrl 可增减选择。卡片内可自由留空。|在空白處拖曳以框選圖示，按住 Ctrl 可增減選取。卡片內可自由留空。|Drag in an empty area to select icons. Hold Ctrl to add or remove selections. You can leave gaps in a card.|Tracez un cadre sur une zone vide pour sélectionner des icônes. Maintenez Ctrl pour modifier la sélection. Vous pouvez laisser des cases vides.|Ziehen Sie auf einer freien Fläche einen Auswahlrahmen. Mit Strg ändern Sie die Auswahl. In Karten können Lücken bleiben.|Выделяйте значки рамкой на свободном месте. Удерживайте Ctrl для изменения выделения. В карточках можно оставлять пустые ячейки.|Arrastra en una zona vacía para seleccionar iconos. Mantén Ctrl para añadir o quitar elementos. Puedes dejar huecos en la tarjeta.|空白をドラッグしてアイコンを範囲選択します。Ctrl キーを押しながら選択を追加・解除できます。カード内には空白を残せます。
+已锁定 · 右键管理|已鎖定 · 按右鍵管理|Locked · Right-click to manage|Verrouillée · Clic droit pour gérer|Gesperrt · Rechtsklick zum Verwalten|Закреплено · Правая кнопка для настройки|Bloqueada · Clic derecho para gestionar|固定中 · 右クリックで設定
+长按拖动整张卡片|長按拖曳整張卡片|Hold to move the card|Maintenez pour déplacer la carte|Zum Verschieben gedrückt halten|Удерживайте для перемещения|Mantén pulsado para mover la tarjeta|長押しでカードを移動
+管理这张卡片|管理這張卡片|Manage this card|Gérer cette carte|Karte verwalten|Настроить карточку|Gestionar tarjeta|カードを管理
+解锁布局|解除配置鎖定|Unlock layout|Déverrouiller|Layout entsperren|Открепить|Desbloquear diseño|配置の固定を解除
+锁定布局|鎖定配置|Lock layout|Verrouiller|Layout sperren|Закрепить|Bloquear diseño|配置を固定
+切换到原桌面|切換到原桌面|Restore desktop|Bureau d’origine|Originaldesktop|Исходный рабочий стол|Escritorio original|元のデスクトップに戻す
+运行中|執行中|Active|Actif|Aktiv|Активно|Activo|実行中
+原桌面|原桌面|Original|Initial|Original|Исходный|Original|標準
+开启美化桌面|開啟美化桌面|Enable desktop styling|Activer le style|Desktop-Stil aktivieren|Включить оформление|Activar estilo|カスタマイズを有効化
+快捷菜单|快速選單|Quick menu|Menu rapide|Schnellmenü|Быстрое меню|Menú rápido|クイックメニュー
+单击管理|按一下管理|Click to manage|Cliquer pour gérer|Zum Verwalten klicken|Нажмите для настройки|Haz clic para gestionar|クリックで管理
+在灵动岛上滚动鼠标切换视图，右键打开设置。|在動態島上滾動滑鼠滾輪切換檢視，按右鍵開啟設定。|Scroll over the island to switch views. Right-click for settings.|Survolez l’îlot et faites défiler pour changer de vue. Clic droit pour les réglages.|Scrollen Sie über der Insel, um die Ansicht zu wechseln. Rechtsklick öffnet die Einstellungen.|Прокручивайте колёсико над островом для смены вида. Правая кнопка открывает настройки.|Desplázate sobre la isla para cambiar de vista. Haz clic derecho para abrir los ajustes.|アイランド上でスクロールして表示を切り替え、右クリックで設定を開きます。
+音乐|音樂|Music|Musique|Musik|Музыка|Música|音楽
+性能|效能|Performance|Performances|Leistung|Нагрузка|Rendimiento|パフォーマンス
+时钟|時鐘|Clock|Horloge|Uhr|Часы|Reloj|時計
+曲目与播放控制|曲目與播放控制|Playback controls|Lecture audio|Wiedergabe|Управление плеером|Reproducción|曲と再生操作
+CPU · 内存 · GPU · 下载|CPU · 記憶體 · GPU · 下載|CPU · RAM · GPU · Net|CPU · RAM · GPU · Réseau|CPU · RAM · GPU · Netz|CPU · ОЗУ · GPU · Сеть|CPU · RAM · GPU · Red|CPU・メモリ・GPU・通信
+本地日期与时间|本機日期與時間|Local date and time|Date et heure locales|Lokale Zeit und Datum|Местные дата и время|Fecha y hora locales|現地の日付と時刻
+显示灵动岛|顯示動態島|Show Dynamic Island|Afficher l’îlot dynamique|Dynamic Island anzeigen|Показывать остров|Mostrar la isla dinámica|アイランドを表示
+鼠标悬停时展开|滑鼠停留時展開|Expand on hover|Développer au survol|Bei Mauszeigerkontakt aufklappen|Разворачивать при наведении|Expandir al pasar el cursor|マウスを重ねて展開
+全屏应用时隐藏|使用全螢幕應用程式時隱藏|Hide for full-screen apps|Masquer en plein écran|Im Vollbild ausblenden|Скрывать в полноэкранном режиме|Ocultar en pantalla completa|全画面表示中は隠す
+距屏幕顶部|距螢幕頂端|Top offset|Marge du haut|Abstand oben|Отступ сверху|Margen superior|上端からの距離
+点击灵动岛展开，再点顶部收起。关闭悬停展开后，点击岛外也能收起。|點選動態島展開，再點頂端收合。關閉滑鼠停留展開後，點選島外也可收合。|Click to expand the island. Click the top to collapse it. If hover is off, clicking outside also collapses it.|Cliquez pour ouvrir l’îlot, puis en haut pour le refermer. Si le survol est désactivé, un clic à l’extérieur le referme aussi.|Klicken Sie auf die Insel zum Öffnen und oben zum Schließen. Ist das Aufklappen per Mauszeiger aus, schließt auch ein Klick außerhalb die Insel.|Щёлкните по острову, чтобы открыть его, и по верху, чтобы свернуть. Если раскрытие при наведении отключено, можно также щёлкнуть вне острова.|Haz clic en la isla para abrirla y arriba para cerrarla. Si desactivas la expansión al pasar el cursor, también puedes hacer clic fuera.|クリックで展開し、上部をクリックすると閉じます。マウスを重ねて展開がオフのときは外側をクリックしても閉じます。
+灵动岛设置|動態島設定|Island settings|Réglages de l’îlot|Inseleinstellungen|Настройки острова|Ajustes de la isla|アイランドの設定
+管理收纳卡片|管理收納卡片|Manage cards|Gérer les cartes|Karten verwalten|Настроить карточки|Gestionar tarjetas|カードを管理
+切换原桌面 / 美化|切換原桌面 / 美化|Toggle desktop styling|Activer ou désactiver le style|Desktop-Stil umschalten|Сменить оформление|Alternar estilo|デスクトップの表示を切り替え
+设置|設定|Settings|Réglages|Einstellungen|Настройки|Ajustes|設定
+音乐设置|音樂設定|Music settings|Réglages audio|Musikeinstellungen|Настройки музыки|Ajustes de música|音楽の設定
+性能设置|效能設定|Performance settings|Indicateurs|Leistungsanzeige|Датчики|Métricas|パフォーマンス設定
+时钟设置|時鐘設定|Clock settings|Réglages de l’horloge|Uhreinstellungen|Настройки часов|Ajustes del reloj|時計の設定
+折叠时至少保留一项，展开显示全部|收合時至少保留一項，展開顯示全部|Select at least one. Expand to see all.|Choisissez au moins un indicateur. Dépliez pour tout voir.|Mindestens einen Wert wählen. Aufgeklappt sind alle sichtbar.|Выберите хотя бы один. В развёрнутом виде видны все.|Elige al menos uno. Al expandir se muestran todos.|1 項目以上選択。展開するとすべて表示されます。
+隐藏|隱藏|Hide|Masquer|Ausblenden|Скрыть|Ocultar|非表示
+显示|顯示|Show|Afficher|Einblenden|Показать|Mostrar|表示
+至少保留一项|至少保留一項|Keep at least one metric|Gardez au moins un indicateur|Mindestens einen Wert beibehalten|Оставьте хотя бы один показатель|Conserva al menos un indicador|1 項目以上選択してください
+折叠时显示歌曲封面|收合時顯示專輯封面|Show cover art when collapsed|Afficher la pochette en mode compact|Albumcover in kompakter Ansicht zeigen|Обложка в свёрнутом виде|Mostrar portada en vista compacta|折りたたみ時にカバーを表示
+展开时滚动长歌名|展開時捲動長歌名|Scroll long titles when expanded|Faire défiler les titres longs en vue étendue|Lange Titel in erweiterter Ansicht durchlaufen lassen|Прокручивать длинные названия при раскрытии|Desplazar títulos largos en vista ampliada|展開時に長い曲名をスクロール
+使用 24 小时制|使用 24 小時制|Use 24-hour time|Format 24 heures|24-Stunden-Format|24-часовой формат|Formato de 24 horas|24 時間表示
+显示秒数|顯示秒數|Show seconds|Afficher les secondes|Sekunden anzeigen|Показывать секунды|Mostrar segundos|秒を表示
+内存|記憶體|RAM|RAM|RAM|ОЗУ|RAM|メモリ
+下载|下載|Download|Réception|Download|Приём|Descarga|受信
+正在采样|取樣中|Sampling…|Mesure…|Messung…|Замер…|Midiendo…|測定中…
+近 {0} 次均值    {1:0}%|近 {0} 次平均    {1:0}%|Avg ({0})  {1:0}%|Moy. ({0})  {1:0}%|Ø ({0})  {1:0}%|Сред. ({0})  {1:0}%|Media ({0})  {1:0}%|平均（{0} 回） {1:0}%
+暂无法读取|暫時無法讀取|Unavailable|Indisponible|Nicht verfügbar|Нет данных|No disponible|取得できません
+最忙引擎|最忙引擎|Busiest|Max.|Spitze|Макс.|Máx.|最大負荷
+均值|平均|Avg|Moy.|Ø|Ср.|Media|平均
+等待 GPU 数据|等待 GPU 資料|Waiting for GPU data|En attente des données GPU|Warten auf GPU-Daten|Ожидание данных GPU|Esperando datos de GPU|GPU データの取得中
+NVIDIA 独立显卡|NVIDIA 獨立顯示卡|NVIDIA discrete GPU|GPU dédié NVIDIA|Dedizierte NVIDIA-GPU|Дискретная видеокарта NVIDIA|GPU dedicada NVIDIA|NVIDIA 専用 GPU
+Windows 最忙 GPU 引擎|Windows 最忙的 GPU 引擎|Busiest Windows GPU engine|Moteur GPU le plus sollicité sous Windows|Am stärksten ausgelastete GPU-Engine unter Windows|Самый загруженный движок GPU в Windows|Motor de GPU más utilizado en Windows|Windows で最も負荷の高い GPU エンジン
+系统媒体|系統媒體|System media|Média système|Systemmedien|Медиа системы|Medios del sistema|システムメディア
+点左侧音符选择音乐软件|點選左側音符來選擇播放器|Click the note to pick a player|Cliquez sur la note pour choisir un lecteur|Per Klick auf die Note Player wählen|Нажмите ноту для выбора плеера|Pulsa la nota para elegir un reproductor|音符をクリックしてプレーヤーを選択
+正在播放|播放中|Playing|En lecture|Wiedergabe|Воспроизведение|Reproduciendo|再生中
+暂无播放|尚未播放|Nothing playing|Aucune lecture|Keine Wiedergabe|Нет воспроизведения|Sin reproducción|再生していません
+已暂停|已暫停|Paused|En pause|Pausiert|На паузе|En pausa|一時停止中
+未检测到播放|未偵測到播放|No playback detected|Aucune lecture détectée|Keine Wiedergabe erkannt|Воспроизведение не обнаружено|No se detecta reproducción|再生を検出できません
+已打开|已開啟|Open|Ouvert|Geöffnet|Открыт|Abierto|起動中
+切换软件|切換播放器|Switch player|Changer de lecteur|Player wechseln|Сменить плеер|Cambiar reproductor|プレーヤーを切り替え
+选择音乐软件|選擇音樂播放器|Choose a player|Choisir un lecteur|Player auswählen|Выбрать плеер|Elegir reproductor|音楽プレーヤーを選択
+播放或暂停|播放或暫停|Play or pause|Lire ou mettre en pause|Wiedergabe oder Pause|Играть или приостановить|Reproducir o pausar|再生または一時停止
+上一首|上一首|Previous track|Titre précédent|Vorheriger Titel|Предыдущий трек|Pista anterior|前の曲
+下一首|下一首|Next track|Titre suivant|Nächster Titel|Следующий трек|Pista siguiente|次の曲
+无法打开{0}，正在重新检测音乐软件。|無法開啟{0}，正在重新偵測播放器。|Couldn’t open {0}. Looking for players again.|Impossible d’ouvrir {0}. Nouvelle recherche de lecteurs.|{0} konnte nicht geöffnet werden. Player werden erneut gesucht.|Не удалось открыть {0}. Повторный поиск плееров.|No se pudo abrir {0}. Buscando reproductores de nuevo.|{0} を開けません。プレーヤーを再検索しています。
+收起|收合|Close|Fermer|Zu|Закрыть|Cerrar|閉じる
+刷新播放状态|重新整理播放狀態|Refresh playback status|Actualiser l’état de lecture|Wiedergabestatus aktualisieren|Обновить статус воспроизведения|Actualizar estado de reproducción|再生状態を更新
+重新检测音乐软件|重新偵測播放器|Scan for players|Rechercher des lecteurs|Player erneut suchen|Найти плееры|Buscar reproductores|プレーヤーを再検索
+检测中…|偵測中…|Scanning…|Recherche…|Suche…|Поиск…|Buscando…|検索中…
+重新检测|重新偵測|Rescan|Relancer|Suchen|Поиск|Buscar|再検索
+打开|開啟|Open|Ouvrir|Öffnen|Открыть|Abrir|開く
+下一页|下一頁|Next page|Page suivante|Nächste Seite|Следующая страница|Página siguiente|次のページ
+{0} 暂未响应，已停止重复发送。|{0} 未回應，已停止重試。|{0} is not responding. Retries stopped.|{0} ne répond pas. Tentatives arrêtées.|{0} reagiert nicht. Keine weiteren Versuche.|{0} не отвечает. Повторные попытки остановлены.|{0} no responde. Se detuvieron los reintentos.|{0} が応答しないため、再試行を停止しました。
+未连接到网易云播放栏。请打开网易云主窗口，或在其设置中开启 SMTC。|無法連線至網易雲播放列。請開啟主視窗或在設定中啟用 SMTC。|Can’t reach NetEase Music controls. Open its main window or enable SMTC in its settings.|Commandes NetEase Music inaccessibles. Ouvrez la fenêtre principale ou activez SMTC dans les réglages.|NetEase Music ist nicht erreichbar. Öffnen Sie das Hauptfenster oder aktivieren Sie SMTC in den Einstellungen.|Нет связи с NetEase Music. Откройте главное окно или включите SMTC в настройках.|No se puede controlar NetEase Music. Abre la ventana principal o activa SMTC en sus ajustes.|NetEase Music に接続できません。メイン画面を開くか、設定で SMTC を有効にしてください。
+{0} 暂时无法执行该操作，请检查播放队列。|{0} 暫時無法執行此操作，請檢查播放佇列。|{0} can’t do that right now. Check the queue.|Action indisponible dans {0}. Vérifiez la file de lecture.|Aktion in {0} nicht verfügbar. Prüfen Sie die Warteschlange.|Действие недоступно в {0}. Проверьте очередь.|Acción no disponible en {0}. Comprueba la cola.|{0} で操作できません。再生キューを確認してください。
+播放器未响应，请检查音乐软件是否仍在运行。|播放器未回應，請確認是否仍在執行。|The player didn’t respond. Check that it’s running.|Le lecteur ne répond pas. Vérifiez qu’il est ouvert.|Der Player reagiert nicht. Prüfen Sie, ob er läuft.|Плеер не отвечает. Убедитесь, что он запущен.|El reproductor no responde. Comprueba que esté abierto.|プレーヤーが応答しません。起動しているか確認してください。
+重命名|重新命名|Rename|Renommer|Umbenennen|Переименовать|Cambiar nombre|名前の変更
+取消|取消|Cancel|Annuler|Abbrechen|Отмена|Cancelar|キャンセル
+确定|確定|OK|OK|OK|ОК|Aceptar|OK
+文件名无效。|檔案名稱無效。|Invalid file name.|Nom de fichier non valide.|Ungültiger Dateiname.|Недопустимое имя файла.|Nombre de archivo no válido.|ファイル名が無効です。
+大图标(&R)|大圖示(&R)|La&rge icons|G&randes icônes|G&roße Symbole|К&рупные значки|Iconos g&randes|大アイコン(&R)
+中等图标(&M)|中圖示(&M)|&Medium icons|Icônes &moyennes|&Mittelgroße Symbole|Обычные значки(&M)|Iconos &medianos|中アイコン(&M)
+小图标(&N)|小圖示(&N)|Small ico&ns|Petites icô&nes|Klei&ne Symbole|Мелкие значки(&N)|Iconos pequeños(&N)|小アイコン(&N)
+查看桌面文件|檢視桌面檔案|View desktop files|Voir les fichiers du bureau|Desktopdateien anzeigen|Файлы рабочего стола|Ver archivos del escritorio|デスクトップのファイルを表示
+刷新|重新整理|Refresh|Actualiser|Aktualisieren|Обновить|Actualizar|最新の情報に更新
+这个菜单命令未能执行。|無法執行此選單命令。|Couldn’t run that command.|Impossible d’exécuter cette commande.|Befehl konnte nicht ausgeführt werden.|Не удалось выполнить команду.|No se pudo ejecutar el comando.|コマンドを実行できませんでした。
+系统菜单暂时不可用，已在资源管理器中定位。|系統選單暫時無法使用，已在檔案總管中顯示。|System menu unavailable. Showing the item in File Explorer.|Menu indisponible. Élément affiché dans l’Explorateur.|Systemmenü nicht verfügbar. Element im Explorer angezeigt.|Системное меню недоступно. Объект показан в проводнике.|Menú no disponible. Se muestra el elemento en el Explorador.|システムメニューを使用できないため、エクスプローラーで表示しました。
+显示更多选项|顯示其他選項|Show more options|Afficher plus d’options|Weitere Optionen anzeigen|Показать ещё|Mostrar más opciones|その他のオプションを表示
+查看|檢視|View|Affichage|Ansicht|Вид|Ver|表示
+新建|新增|New|Nouveau|Neu|Создать|Nuevo|新規作成
+粘贴|貼上|Paste|Coller|Einfügen|Вставить|Pegar|貼り付け
+粘贴快捷方式|貼上捷徑|Paste shortcut|Coller le raccourci|Verknüpfung einfügen|Вставить ярлык|Pegar acceso directo|ショートカットの貼り付け
+显示设置|顯示設定|Display settings|Paramètres d’affichage|Anzeigeeinstellungen|Параметры экрана|Configuración de pantalla|ディスプレイ設定
+个性化|個人化|Personalize|Personnaliser|Anpassen|Персонализация|Personalizar|個人用設定
+打开方式|開啟檔案|Open with|Ouvrir avec|Öffnen mit|Открыть с помощью|Abrir con|プログラムから開く
+打开文件所在的位置|開啟檔案位置|Open file location|Ouvrir l’emplacement du fichier|Dateipfad öffnen|Расположение файла|Abrir ubicación del archivo|ファイルの場所を開く
+以管理员身份运行|以系統管理員身分執行|Run as administrator|Exécuter en tant qu’administrateur|Als Administrator ausführen|Запуск от имени администратора|Ejecutar como administrador|管理者として実行
+固定到快速访问|釘選到快速存取|Pin to Quick access|Épingler à Accès rapide|An Schnellzugriff anheften|Закрепить в быстром доступе|Anclar al acceso rápido|クイックアクセスにピン留め
+固定到开始屏幕|釘選到開始畫面|Pin to Start|Épingler au menu Démarrer|An Start anheften|Закрепить в меню «Пуск»|Anclar a Inicio|スタートにピン留め
+从快速访问取消固定|從快速存取取消釘選|Unpin from Quick access|Détacher de l’accès rapide|Von Schnellzugriff lösen|Убрать из быстрого доступа|Desanclar del acceso rápido|クイックアクセスから外す
+从开始屏幕取消固定|從開始畫面取消釘選|Unpin from Start|Détacher du menu Démarrer|Von Start lösen|Открепить от меню «Пуск»|Desanclar de Inicio|スタートから外す
+设为桌面背景|設為桌面背景|Set as desktop background|Choisir comme arrière-plan|Als Desktophintergrund festlegen|Сделать фоном рабочего стола|Establecer como fondo de escritorio|デスクトップの背景に設定
+打印|列印|Print|Imprimer|Drucken|Печать|Imprimir|印刷
+剪切|剪下|Cut|Couper|Ausschneiden|Вырезать|Cortar|切り取り
+复制|複製|Copy|Copier|Kopieren|Копировать|Copiar|コピー
+共享|共用|Share|Partager|Teilen|Поделиться|Compartir|共有
+删除|刪除|Delete|Supprimer|Löschen|Удалить|Eliminar|削除
+复制文件地址|複製路徑|Copy as path|Copier en tant que chemin|Als Pfad kopieren|Копировать как путь|Copiar como ruta|パスのコピー
+属性|內容|Properties|Propriétés|Eigenschaften|Свойства|Propiedades|プロパティ
+文件夹|資料夾|Folder|Dossier|Ordner|Папка|Carpeta|フォルダー
+快捷方式|捷徑|Shortcut|Raccourci|Verknüpfung|Ярлык|Acceso directo|ショートカット
+布局尚未保存，请检查程序文件夹是否可写。|尚未儲存配置，請檢查程式資料夾是否可寫入。|Changes not saved. Check write access to the app folder.|Modifications non enregistrées. Vérifiez les droits d’écriture du dossier.|Nicht gespeichert. Prüfen Sie den Schreibzugriff auf den Programmordner.|Изменения не сохранены. Проверьте права записи в папку программы.|Cambios sin guardar. Comprueba los permisos de escritura de la carpeta.|変更を保存できません。アプリのフォルダーへの書き込み権限を確認してください。
+桌面视图未就绪或空位不足，已保留原桌面。请缩小卡片或减小网格间距。|桌面尚未就緒或空位不足，已保留原桌面。請縮小卡片或減少格線間距。|Desktop not ready or out of space. Windows icons are still visible. Try smaller cards or a tighter grid.|Bureau indisponible ou espace insuffisant. Les icônes Windows restent visibles. Réduisez les cartes ou l’espacement.|Desktop nicht bereit oder zu wenig Platz. Windows-Symbole bleiben sichtbar. Verkleinern Sie Karten oder Rasterabstand.|Рабочий стол не готов или не хватает места. Значки Windows сохранены. Уменьшите карточки или шаг сетки.|Escritorio no disponible o sin espacio. Se mantienen los iconos de Windows. Reduce las tarjetas o el espaciado.|デスクトップの準備中か空き不足のため、元の表示を維持します。カードかグリッド間隔を小さくしてください。
+未能打开这个项目，请检查原快捷方式。|無法開啟此項目，請檢查原捷徑。|Couldn’t open the item. Check the original shortcut.|Ouverture impossible. Vérifiez le raccourci d’origine.|Öffnen fehlgeschlagen. Prüfen Sie die Verknüpfung.|Не удалось открыть объект. Проверьте ярлык.|No se pudo abrir. Comprueba el acceso directo.|開けません。元のショートカットを確認してください。
+无法访问当前用户的启动文件夹。|無法存取目前使用者的啟動資料夾。|Can’t access your Startup folder.|Dossier Démarrage inaccessible.|Kein Zugriff auf den Autostartordner.|Нет доступа к папке автозагрузки.|No se puede acceder a la carpeta Inicio.|スタートアップフォルダーにアクセスできません。
+同名启动项已存在。|已有同名啟動項目。|A startup item with that name exists.|Un élément de démarrage porte déjà ce nom.|Gleichnamiger Autostarteintrag vorhanden.|Такая запись автозагрузки уже есть.|Ya existe un elemento de inicio con ese nombre.|同名のスタートアップ項目があります。
+启动目录里已有其他同名快捷方式，已保留原文件。|啟動資料夾已有同名捷徑，已保留原檔。|A different shortcut with the same name was left intact.|Un autre raccourci du même nom a été conservé.|Die gleichnamige Verknüpfung wurde beibehalten.|Другой ярлык с тем же именем сохранён.|Se conservó otro acceso directo con ese nombre.|同名の別のショートカットを保持しました。
+启动目录中已有同名文件。|啟動資料夾已有同名檔案。|A file with that name exists in Startup.|Un fichier du même nom existe dans Démarrage.|Eine gleichnamige Datei ist im Autostart vorhanden.|В автозагрузке уже есть одноимённый файл.|Ya hay un archivo con ese nombre en Inicio.|スタートアップに同名のファイルがあります。
+启动项未能保存。|啟動項目未能儲存。|Couldn’t save the startup item.|Enregistrement du démarrage impossible.|Autostarteintrag nicht gespeichert.|Не удалось сохранить запись.|No se pudo guardar el elemento de inicio.|スタートアップ項目を保存できません。
+无法更改开机自启动。|無法變更開機自動啟動。|Can’t change autostart.|Impossible de modifier le démarrage.|Autostart lässt sich nicht ändern.|Не удалось изменить автозапуск.|No se puede cambiar el inicio automático.|自動起動を変更できません。
+展开时显示三行歌词|展開時顯示三行歌詞|Show three lyric lines when expanded|Afficher trois lignes de paroles dans la vue étendue|Aufgeklappt drei Liedzeilen anzeigen|Три строки текста в развёрнутом виде|Mostrar tres líneas de letra al expandir|展開時に歌詞を3行表示
+折叠时在第二行显示歌词|收合時在第二行顯示歌詞|Show lyrics below the compact controls|Afficher les paroles sous les commandes compactes|Liedtext unter den kompakten Bedienelementen zeigen|Текст второй строкой в свёрнутом виде|Mostrar letra bajo los controles compactos|折りたたみ時に2行目に歌詞を表示
+本地无歌词时查询 LRCLIB|本機無歌詞時查詢 LRCLIB|Look up missing lyrics on LRCLIB|Rechercher les paroles manquantes sur LRCLIB|Fehlende Liedtexte bei LRCLIB suchen|Искать недостающие тексты в LRCLIB|Buscar letras que falten en LRCLIB|ローカルに歌詞がない場合は LRCLIB で検索
+仅发送歌名和歌手，时长在本地比对。|僅傳送歌名和歌手，時長在本機比對。|Only the song title and artist are sent. Duration is checked locally.|Seuls le titre et l’artiste sont envoyés. La durée est vérifiée localement.|Nur Titel und Interpret werden gesendet. Die Länge wird lokal geprüft.|Отправляются только название и исполнитель. Длительность сравнивается локально.|Solo se envían el título y el artista. La duración se compara localmente.|曲名とアーティストのみを送信し、再生時間は端末上で照合します。
+本地歌词|本機歌詞|Local lyrics|Paroles locales|Lokale Liedtexte|Локальные тексты|Letras locales|ローカル歌詞
+打开文件夹|開啟資料夾|Open folder|Ouvrir le dossier|Ordner öffnen|Открыть папку|Abrir carpeta|フォルダーを開く
+重新加载|重新載入|Reload|Recharger|Neu laden|Обновить|Recargar|再読み込み
+无法打开歌词文件夹。|無法開啟歌詞資料夾。|Could not open the lyrics folder.|Impossible d’ouvrir le dossier des paroles.|Liedtextordner nicht verfügbar.|Не удалось открыть папку текстов.|No se pudo abrir la carpeta de letras.|歌詞フォルダーを開けません。
+正在确认收藏状态|正在確認收藏狀態|Checking favorites…|Vérification des favoris…|Favoriten werden geprüft…|Проверка избранного…|Comprobando favoritos…|お気に入りを確認中…
+暂时无法确认收藏状态，请打开播放器主窗口。|無法確認收藏狀態，請開啟播放器主視窗。|Favorite status unavailable. Open the player window.|État des favoris inconnu. Ouvrez le lecteur.|Favoritenstatus unbekannt. Öffnen Sie den Player.|Статус избранного неизвестен. Откройте плеер.|No se conoce el estado. Abre el reproductor.|お気に入りの状態が不明です。プレーヤーを開いてください。
+已收藏，点击取消收藏|已收藏，點選取消收藏|Remove from liked songs|Retirer des favoris|Aus Favoriten entfernen|Убрать из избранного|Quitar de favoritos|お気に入りから削除
+收藏到我喜欢的音乐|加入我喜歡的音樂|Add to liked songs|Ajouter aux favoris|Zu Favoriten hinzufügen|Добавить в избранное|Añadir a favoritos|お気に入りに追加
+已收藏|已收藏|Liked|En favoris|Favorit|В избранном|En favoritos|登録済み
+未收藏|未收藏|Not liked|Hors favoris|Kein Favorit|Не в избранном|Sin marcar|未登録
+请打开播放器主窗口|請開啟播放器主視窗|Open the player window|Ouvrez le lecteur|Player öffnen|Откройте плеер|Abre el reproductor|プレーヤーを開いてください
+未能确认收藏变更，请在播放器中查看。|無法確認收藏變更，請在播放器中查看。|Couldn’t confirm the change. Check the player.|Modification non confirmée. Vérifiez dans le lecteur.|Änderung nicht bestätigt. Bitte im Player prüfen.|Изменение не подтверждено. Проверьте в плеере.|Cambio sin confirmar. Comprueba el reproductor.|変更を確認できません。プレーヤーで確認してください。
+桌面空闲时按空格播放或暂停|桌面閒置時按空白鍵播放或暫停|Press Space on the desktop to play or pause|Espace sur le bureau pour lire ou mettre en pause|Leertaste auf dem Desktop für Wiedergabe oder Pause|Пробел на рабочем столе для запуска или паузы|Espacio en el escritorio para reproducir o pausar|デスクトップでスペースキーを押して再生・一時停止
