@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 28" width="470" height="28" role="img" aria-label="5.4.3 · Windows 10 / 11 x64 · GPL-3.0-only · 8 languages">
+  <g fill="#172d49">
+    <rect width="80" height="28" rx="7"/><rect x="87" width="159" height="28" rx="7"/>
+    <rect x="253" width="105" height="28" rx="7"/><rect x="365" width="105" height="28" rx="7"/>
+  </g>
+  <circle cx="15" cy="14" r="3.7" fill="#72e6ba"/>
+  <path fill="#85d2ff" d="M100 8h5.5v5.5H100zm6.5 0h5.5v5.5h-5.5zM100 14.5h5.5V20H100zm6.5 0h5.5V20h-5.5z"/>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600" text-anchor="middle" fill="#f1f8ff">
+    <text x="46" y="18.5">v5.4.3</text><text x="177" y="18.5">Windows 10 / 11 x64</text>
+    <text x="305.5" y="18.5">GPL-3.0-only</text><text x="417.5" y="18.5">8 languages</text>
+  </g>
+</svg>

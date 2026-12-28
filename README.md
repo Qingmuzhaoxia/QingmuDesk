@@ -1,56 +1,71 @@
-# 清暮桌面 · Qingmu Desk
+<h1 align="center"><img src="docs/images/qingmu.webp" alt="" width="40" height="40" align="absmiddle"> 清暮桌面 · Qingmu Desk</h1>
 
-把桌面图标收进可自由排布的玻璃卡片，在屏幕顶部切歌、看歌词或查看电脑负载。清暮桌面在 Windows 主屏上显示独立布局，退出后恢复原生桌面图标。
+<p align="center">桌面图标收进玻璃卡片，歌词和电脑负载留在屏幕顶端。</p>
 
-**[下载 Windows x64 便携版 5.4.3](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/download/v5.4.3/QingmuDesk-5.4.3-windows-x64.zip)**　·　[版本与校验文件](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/tag/v5.4.3)　·　[English](README.en.md)　·　[使用手册](docs/Guide.zh-CN.txt)
+<p align="center">
+  <img src="docs/images/release.svg" width="470" alt="v5.4.3 · Windows 10 / 11 x64 · GPL-3.0-only · 8 languages">
+</p>
 
-**[GPL-3.0-only](LICENSE)**　·　[品牌素材授权](BRANDING.md)　·　[5.4.3 对应源码](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/download/v5.4.3/QingmuDesk-5.4.3-source.zip)
+<p align="center">
+  <strong><a href="https://github.com/Qingmuzhaoxia/QingmuDesk/releases/download/v5.4.3/QingmuDesk-5.4.3-windows-x64.zip">下载 Windows 便携版</a></strong>　·　
+  <a href="https://github.com/Qingmuzhaoxia/QingmuDesk/releases/tag/v5.4.3">版本与校验值</a>　·　
+  <a href="docs/Guide.zh-CN.txt">使用手册</a>　·　
+  <a href="README.en.md">English</a>
+</p>
 
-![清暮桌面控制中心示例，截图来自 5.4.2](docs/images/studio.png)
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/desktop.jpg">
+    <source type="image/webp" srcset="docs/images/desktop.webp">
+    <img src="docs/images/desktop.gif" width="100%" alt="框选三个文件夹拖入卡片，悬停预览壁纸，展开灵动岛查看歌词和系统负载">
+  </picture>
+</p>
+<p align="center"><sub>15 秒循环演示 · 使用示例文件、歌词和性能数据 · <a href="docs/images/desktop.jpg">静态截图</a> · <a href="docs/images/desktop.gif">GIF</a></sub></p>
 
-## 第一次打开
+| **图标收纳** | **灵动岛** | **玻璃外观** |
+| :---: | :---: | :---: |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/arrange.jpg"><img src="docs/images/arrange.webp" alt="图标收纳"></picture> | <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/island.jpg"><img src="docs/images/island.webp" alt="灵动岛"></picture> | <picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/images/glass.jpg"><img src="docs/images/glass.webp" alt="玻璃外观"></picture> |
+| 拖动图标，相邻图标自动让位。 | 展开看歌词，滚轮切换到性能或时钟。 | 拖动滑块，调节卡片底色浓度。 |
 
-1. 在 Windows 10 或 11 x64 上，将便携版完整解压到一个固定、可写的文件夹。运行需要 .NET Framework 4.8。
-2. 双击 `QingmuDesk.exe`。拖动图标到卡片中，长按卡片标题移动卡片。想恢复原样时，在「收纳卡片」中点击「查看原桌面」。
-3. 关闭控制中心后程序仍在运行。单击系统托盘图标可重新打开，点击左下角「退出清暮桌面」可结束运行并恢复 Windows 图标。
+## 第一次使用
 
-> 更新时先退出旧版，保留原目录的 `layout.xml` 和 `layout.xml.bak`。当前版本未作代码签名，下载后可核对 Release 中的 SHA-256。
+1. **解压运行**　将便携版完整解压到固定、可写的文件夹，双击 `QingmuDesk.exe`。需要 Windows 10 或 11 x64 和 .NET Framework 4.8。程序暂未签名，可用[发布页的 SHA-256](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/tag/v5.4.3) 核对下载包。
+2. **整理主屏**　在空白处拖出选框，按 Ctrl 增减选择，再把图标拖进卡片。按 Esc 可取消拖动。长按卡片标题可移动整张卡片。
+3. **查看原桌面**　在「收纳卡片」中点「查看原桌面」。关闭控制中心后程序仍在托盘运行，单击托盘图标可重新打开。点击「退出清暮桌面」可结束运行并恢复 Windows 原生图标。
 
-## 桌面上的三个常用操作
+更新前请先退出程序，保留原目录下的 `layout.xml` 和 `layout.xml.bak`。
+
+## 常用操作
 
 | 想做什么 | 怎么操作 |
 | --- | --- |
-| 一次整理多个图标 | 从空白处框选，按 Ctrl 增减选择。拖动时相邻图标会预先让位，按 Esc 可取消。 |
-| 给卡片换个顺序 | 在控制中心拖动名称标签。相邻标签会滑开，松手保存。桌面上的卡片位置和分组保持原样。 |
-| 预览图片或打开更多操作 | 悬停图片查看大图。右击文件可使用常用命令，Shift + 右键可打开 Windows 扩展菜单。 |
+| 预览图片、打开右键菜单 | 将鼠标悬停在图片上查看大图。右键打开常用命令，Shift + 右键打开 Windows 扩展菜单。 |
+| 调整控制中心的列表顺序 | 拖动名称标签排序，桌面卡片的位置和分组保持不变。 |
+| 切歌、看歌词 | 单击灵动岛展开，再点顶部收起。展开时可显示三行同步歌词，折叠时可显示第二行。可单独关闭播放时间和进度条。 |
+| 查看电脑负载 | 在岛上滚动切换音乐、性能和时钟。可选 CPU、内存、GPU 和下载速度。无可用 GPU 数据时显示短横线。 |
+| 换语言或调外观 | 打开「外观与吸附」，调整玻璃底色、圆角和图标大小。默认跟随 Windows 语言，未匹配时使用英语。 |
 
-## 屏幕顶部的灵动岛
+支持简体中文、繁體中文、English、Français、Deutsch、Русский、Español 和日本語。
 
-在岛上滚动鼠标切换音乐、性能和时钟。单击展开，再点顶部收起。悬停展开和全屏隐藏可以单独设置。
+<details>
+<summary>音乐兼容性与隐私</summary>
 
-- **音乐**　支持播放、暂停、上一首、下一首和专辑封面。可在音乐设置单独隐藏计时和进度条。展开显示三行同步歌词，折叠时可选择显示第二行。歌词按行滚动，当前行随时间逐渐点亮。
-- **性能**　选择折叠时展示的 CPU、内存、GPU 和下载速度。展开后显示全部指标。没有可用的 GPU 数据时显示短横线。
-- **时钟**　支持 12 或 24 小时制，可单独显示秒数。
+优先使用本地歌词。**联网查询默认关闭**。启用后，本地缺少同步歌词时，清暮会把歌名和歌手发送给 LRCLIB。
 
-<p align="center"><img src="docs/images/lyrics-wide.png" width="540" alt="灵动岛的三行歌词界面，使用模拟歌曲与测试文字"></p>
+进度信息由播放器提供。网易云音乐未上报进度时，清暮可能在本机临时分析播放器底部进度条区域，不保存或上传画面。进度不可靠时会隐藏时间数字，拖动进度、循环或变速后歌词估算可能偏移。红心收藏目前针对网易云音乐，播放器最小化时窗口可能短暂出现。
 
-截图使用示例数据。音乐信息由播放器提供，收藏联动目前针对网易云音乐。部分播放器或主题无法提供准确进度，清暮会隐藏不可靠的时间数字。歌词估算可能在拖动进度条、循环或变速后偏移。
+[查看数据与权限说明](docs/PRIVACY.md)
 
-## 语言和隐私
-
-「外观与吸附 → 语言」默认跟随系统，未匹配时使用英语。内置简体中文、繁體中文、English、Français、Deutsch、Русский、Español、日本語。
-
-本地歌词优先。**联网查询默认关闭**，启用后本地缺失时会向 LRCLIB 发送歌名和歌手。网易云没有上报进度时，清暮可能在本机临时分析播放器底部进度条区域，不保存或上传画面。详见 [数据与权限说明](docs/PRIVACY.md)。
-
-## 许可证与品牌素材
-
-- **源码**　程序和构建脚本采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`）。允许使用、修改和商用。分发改版时须注明改动，按 GPLv3 授权并向接收者提供对应源码。程序按现状提供，不提供担保。
-- **个人 Logo、清暮工作室标志、含标志的图标和开头动画**　这些视觉素材[单独授权](BRANDING.md)。允许本地编译测试、完整传播官方原版和使用截图介绍项目。
-- **公开发布改版**　须移除或替换上述素材，明确标注非官方版本。默认构建不含官方图标和片头。单独使用品牌素材须另获许可，不得冒充官方或暗示工作室背书。通用动画代码仍适用 GPLv3。
+</details>
 
 ## 开发与反馈
 
-- [编译、运行测试和打包](docs/BUILD.md) · [5.4.3 更新说明](CHANGELOG.md)
-- [反馈问题](https://github.com/Qingmuzhaoxia/QingmuDesk/issues/new/choose) 时请注明 Windows 版本、缩放比例和复现步骤，先遮盖个人文件名和账号信息。
+[构建与测试](docs/BUILD.md) · [5.4.3 对应源码](https://github.com/Qingmuzhaoxia/QingmuDesk/releases/download/v5.4.3/QingmuDesk-5.4.3-source.zip) · [更新记录](CHANGELOG.md) · [反馈问题](https://github.com/Qingmuzhaoxia/QingmuDesk/issues/new/choose)
 
-清暮工作室制作
+反馈时请注明 Windows 版本、显示缩放比例和复现步骤。附图前请遮盖个人文件名和账号信息。
+
+源码和构建脚本采用 [GPL-3.0-only](LICENSE)，按现状提供，不作担保。允许使用、修改和商用。分发改版须标明修改、沿用 GPLv3，并向接收者提供对应源码。
+
+个人 Logo、工作室标志、品牌图标和片头[单独授权](BRANDING.md)。允许本地测试、完整转发官方原版和用截图介绍项目。公开发布改版须移除或替换品牌素材，并标注非官方版本。默认构建不含官方图标和片头，通用动画代码仍适用 GPLv3。
+
+<p align="center"><sub>清暮工作室 · Qingmu Studio</sub></p>
